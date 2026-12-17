@@ -1,0 +1,24 @@
+Designator,Mid X,Mid Y,Layer,Rotation
+C1,27.00mm,21.00mm,Top,0
+C2,25.00mm,10.00mm,Top,0
+C3,64.00mm,50.00mm,Top,0
+C4,73.00mm,50.00mm,Top,0
+C5,45.00mm,27.50mm,Top,0
+C6,54.00mm,27.50mm,Top,0
+C7,52.00mm,7.50mm,Top,0
+C8,76.00mm,27.50mm,Top,0
+D1,12.00mm,34.00mm,Top,180
+F1,14.00mm,21.00mm,Top,0
+J1,14.00mm,10.00mm,Top,0
+J2,14.00mm,50.00mm,Top,0
+J3,64.00mm,7.50mm,Top,0
+LED1,88.00mm,7.50mm,Top,0
+Q1,29.00mm,47.00mm,Top,90
+R1,30.00mm,33.00mm,Top,90
+R2,24.00mm,33.00mm,Top,90
+R3,65.00mm,27.50mm,Top,0
+R4,77.00mm,7.50mm,Top,0
+R5,36.00mm,8.00mm,Top,0
+SW1,85.00mm,50.00mm,Top,0
+U1_BOT,68.00mm,14.80mm,Top,0
+U1_TOP,68.00mm,40.20mm,Top,0

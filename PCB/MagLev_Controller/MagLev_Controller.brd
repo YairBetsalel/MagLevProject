@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eagle version="9.6.2">
+  <drawing>
+    <grid distance="1" unitdist="mm" unit="mm" style="lines" multiple="1" display="yes"/>
+    <layers>
+      <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+      <layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+      <layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+      <layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+      <layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="29" name="tStop" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="30" name="bStop" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="45" name="Holes" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
+      <layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+      <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+    </layers>
+    <board>
+      <plain>
+        <wire x1="0.000" y1="0.000" x2="100.000" y2="0.000" width="0.150" layer="20"/>
+        <wire x1="100.000" y1="0.000" x2="100.000" y2="60.000" width="0.150" layer="20"/>
+        <wire x1="100.000" y1="60.000" x2="0.000" y2="60.000" width="0.150" layer="20"/>
+        <wire x1="0.000" y1="60.000" x2="0.000" y2="0.000" width="0.150" layer="20"/>
+        <hole x="4.00" y="4.00" drill="3.2"/>
+        <hole x="96.00" y="4.00" drill="3.2"/>
+        <hole x="4.00" y="56.00" drill="3.2"/>
+        <hole x="96.00" y="56.00" drill="3.2"/>
+        <wire x1="36.000" y1="12.000" x2="36.000" y2="58.000" width="0.200" layer="21"/>
+        <text x="9.0" y="1.5" size="1.2" layer="21">PGND (12V PWR)</text>
+        <text x="40.0" y="56.8" size="1.2" layer="21">AGND (3.3V SENSE)  MagLev 100x60 TH Rev2</text>
+      </plain>
+      <libraries>
+        <library name="maglev_rig">
+          <packages>
+            <package name="AXIAL_10MM">
+              <pad name="1" x="-5.080" y="0.000" drill="0.900" diameter="2.000" shape="round"/>
+              <pad name="2" x="5.080" y="0.000" drill="0.900" diameter="2.000" shape="round"/>
+              <wire x1="-3.200" y1="-1.200" x2="3.200" y2="-1.200" width="0.150" layer="21"/>
+              <wire x1="3.200" y1="-1.200" x2="3.200" y2="1.200" width="0.150" layer="21"/>
+              <wire x1="3.200" y1="1.200" x2="-3.200" y2="1.200" width="0.150" layer="21"/>
+              <wire x1="-3.200" y1="1.200" x2="-3.200" y2="-1.200" width="0.150" layer="21"/>
+              <text x="-2.0" y="1.80" size="0.85" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-2.60" size="0.85" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="RAD_5MM">
+              <pad name="1" x="-2.540" y="0.000" drill="0.900" diameter="2.000" shape="square"/>
+              <pad name="2" x="2.540" y="0.000" drill="0.900" diameter="2.000" shape="round"/>
+              <wire x1="-3.400" y1="-1.600" x2="3.400" y2="-1.600" width="0.150" layer="51"/>
+              <wire x1="3.400" y1="-1.600" x2="3.400" y2="1.600" width="0.150" layer="51"/>
+              <wire x1="3.400" y1="1.600" x2="-3.400" y2="1.600" width="0.150" layer="51"/>
+              <wire x1="-3.400" y1="1.600" x2="-3.400" y2="-1.600" width="0.150" layer="51"/>
+              <wire x1="-1.200" y1="1.600" x2="1.200" y2="1.600" width="0.150" layer="21"/>
+              <wire x1="-1.200" y1="-1.600" x2="1.200" y2="-1.600" width="0.150" layer="21"/>
+              <text x="-2.0" y="2.10" size="0.85" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-3.00" size="0.85" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="LED_TH_5MM">
+              <pad name="1" x="-1.270" y="0.000" drill="0.900" diameter="1.800" shape="square"/>
+              <pad name="2" x="1.270" y="0.000" drill="0.900" diameter="1.800" shape="round"/>
+              <circle x="0" y="0" radius="2.6" width="0.15" layer="21"/>
+              <text x="-2.0" y="3.00" size="0.85" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-4.00" size="0.85" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="TERM_508_2P">
+              <pad name="1" x="-2.540" y="0.000" drill="1.400" diameter="2.800" shape="square"/>
+              <pad name="2" x="2.540" y="0.000" drill="1.400" diameter="2.800" shape="round"/>
+              <wire x1="-5.200" y1="-4.000" x2="5.200" y2="-4.000" width="0.150" layer="21"/>
+              <wire x1="5.200" y1="-4.000" x2="5.200" y2="4.000" width="0.150" layer="21"/>
+              <wire x1="5.200" y1="4.000" x2="-5.200" y2="4.000" width="0.150" layer="21"/>
+              <wire x1="-5.200" y1="4.000" x2="-5.200" y2="-4.000" width="0.150" layer="21"/>
+              <text x="-2.0" y="4.50" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-5.50" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="JST_XH_3P">
+              <pad name="1" x="-2.540" y="0.000" drill="1.000" diameter="1.800" shape="square"/>
+              <pad name="2" x="0.000" y="0.000" drill="1.000" diameter="1.800" shape="round"/>
+              <pad name="3" x="2.540" y="0.000" drill="1.000" diameter="1.800" shape="round"/>
+              <wire x1="-5.000" y1="-2.500" x2="5.000" y2="-2.500" width="0.150" layer="21"/>
+              <wire x1="5.000" y1="-2.500" x2="5.000" y2="3.000" width="0.150" layer="21"/>
+              <wire x1="5.000" y1="3.000" x2="-5.000" y2="3.000" width="0.150" layer="21"/>
+              <wire x1="-5.000" y1="3.000" x2="-5.000" y2="-2.500" width="0.150" layer="21"/>
+              <text x="-2.0" y="3.40" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-3.80" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="TO220_VERT">
+              <pad name="1" x="-2.540" y="0.000" drill="1.100" diameter="2.100" shape="square"/>
+              <pad name="2" x="0.000" y="0.000" drill="1.100" diameter="2.100" shape="round"/>
+              <pad name="3" x="2.540" y="0.000" drill="1.100" diameter="2.100" shape="round"/>
+              <wire x1="-5.200" y1="-2.200" x2="5.200" y2="-2.200" width="0.150" layer="21"/>
+              <wire x1="5.200" y1="-2.200" x2="5.200" y2="2.400" width="0.150" layer="21"/>
+              <wire x1="5.200" y1="2.400" x2="-5.200" y2="2.400" width="0.150" layer="21"/>
+              <wire x1="-5.200" y1="2.400" x2="-5.200" y2="-2.200" width="0.150" layer="21"/>
+              <wire x1="-5.200" y1="1.500" x2="5.200" y2="1.500" width="0.300" layer="21"/>
+              <text x="-2.0" y="2.90" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-3.50" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="DO201AD">
+              <pad name="A" x="-7.620" y="0.000" drill="1.300" diameter="2.600" shape="round"/>
+              <pad name="K" x="7.620" y="0.000" drill="1.300" diameter="2.600" shape="square"/>
+              <wire x1="-4.500" y1="-2.500" x2="4.500" y2="-2.500" width="0.150" layer="21"/>
+              <wire x1="4.500" y1="-2.500" x2="4.500" y2="2.500" width="0.150" layer="21"/>
+              <wire x1="4.500" y1="2.500" x2="-4.500" y2="2.500" width="0.150" layer="21"/>
+              <wire x1="-4.500" y1="2.500" x2="-4.500" y2="-2.500" width="0.150" layer="21"/>
+              <wire x1="3.000" y1="-2.500" x2="3.000" y2="2.500" width="0.350" layer="21"/>
+              <text x="-2.0" y="2.90" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-3.70" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="CAP_RAD_8MM">
+              <pad name="+" x="-1.750" y="0.000" drill="0.900" diameter="2.000" shape="square"/>
+              <pad name="-" x="1.750" y="0.000" drill="0.900" diameter="2.000" shape="round"/>
+              <circle x="0" y="0" radius="4.2" width="0.15" layer="21"/>
+              <text x="-2.0" y="4.60" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-5.60" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="CAP_RAD_6MM">
+              <pad name="+" x="-1.250" y="0.000" drill="0.800" diameter="1.700" shape="square"/>
+              <pad name="-" x="1.250" y="0.000" drill="0.800" diameter="1.700" shape="round"/>
+              <circle x="0" y="0" radius="3.2" width="0.15" layer="21"/>
+              <text x="-2.0" y="3.60" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-4.60" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="BUCK_4PIN">
+              <pad name="IN+" x="-6.350" y="3.810" drill="1.000" diameter="2.000" shape="square"/>
+              <pad name="IN-" x="-6.350" y="-3.810" drill="1.000" diameter="2.000" shape="round"/>
+              <pad name="OUT+" x="6.350" y="3.810" drill="1.000" diameter="2.000" shape="square"/>
+              <pad name="OUT-" x="6.350" y="-3.810" drill="1.000" diameter="2.000" shape="round"/>
+              <wire x1="-8.500" y1="-5.800" x2="8.500" y2="-5.800" width="0.150" layer="21"/>
+              <wire x1="8.500" y1="-5.800" x2="8.500" y2="5.800" width="0.150" layer="21"/>
+              <wire x1="8.500" y1="5.800" x2="-8.500" y2="5.800" width="0.150" layer="21"/>
+              <wire x1="-8.500" y1="5.800" x2="-8.500" y2="-5.800" width="0.150" layer="21"/>
+              <text x="-2.0" y="6.30" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-7.20" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="ESP32S3_DEVKIT">
+              <pad name="3V3" x="-26.670" y="-12.700" drill="1.000" diameter="1.650" shape="square"/>
+              <pad name="5V" x="-26.670" y="12.700" drill="1.000" diameter="1.650" shape="square"/>
+              <pad name="T2" x="-24.130" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B2" x="-24.130" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="GPIO4" x="-21.590" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B3" x="-21.590" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="GPIO5" x="-19.050" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B4" x="-19.050" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="GPIO6" x="-16.510" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B5" x="-16.510" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="GPIO7" x="-13.970" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B6" x="-13.970" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T7" x="-11.430" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B7" x="-11.430" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T8" x="-8.890" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B8" x="-8.890" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T9" x="-6.350" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B9" x="-6.350" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T10" x="-3.810" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B10" x="-3.810" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T11" x="-1.270" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B11" x="-1.270" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T12" x="1.270" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B12" x="1.270" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T13" x="3.810" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B13" x="3.810" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T14" x="6.350" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B14" x="6.350" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T15" x="8.890" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B15" x="8.890" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T16" x="11.430" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B16" x="11.430" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T17" x="13.970" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B17" x="13.970" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T18" x="16.510" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B18" x="16.510" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="GND" x="19.050" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B19" x="19.050" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T20" x="21.590" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B20" x="21.590" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T21" x="24.130" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B21" x="24.130" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="T22" x="26.670" y="-12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <pad name="B22" x="26.670" y="12.700" drill="1.000" diameter="1.650" shape="round"/>
+              <wire x1="-27.800" y1="-14.000" x2="27.800" y2="-14.000" width="0.150" layer="51"/>
+              <wire x1="27.800" y1="-14.000" x2="27.800" y2="14.000" width="0.150" layer="51"/>
+              <wire x1="27.800" y1="14.000" x2="-27.800" y2="14.000" width="0.150" layer="51"/>
+              <wire x1="-27.800" y1="14.000" x2="-27.800" y2="-14.000" width="0.150" layer="51"/>
+              <wire x1="22.000" y1="-4.500" x2="28.000" y2="-4.500" width="0.150" layer="51"/>
+              <wire x1="28.000" y1="-4.500" x2="28.000" y2="4.500" width="0.150" layer="51"/>
+              <wire x1="28.000" y1="4.500" x2="22.000" y2="4.500" width="0.150" layer="51"/>
+              <wire x1="22.000" y1="4.500" x2="22.000" y2="-4.500" width="0.150" layer="51"/>
+              <text x="-2.0" y="14.80" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-15.80" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="SW_6X6">
+              <pad name="1" x="-3.250" y="0.000" drill="1.000" diameter="1.800" shape="round"/>
+              <pad name="2" x="3.250" y="0.000" drill="1.000" diameter="1.800" shape="round"/>
+              <wire x1="-2.000" y1="-2.800" x2="2.000" y2="-2.800" width="0.150" layer="21"/>
+              <wire x1="2.000" y1="-2.800" x2="2.000" y2="2.800" width="0.150" layer="21"/>
+              <wire x1="2.000" y1="2.800" x2="-2.000" y2="2.800" width="0.150" layer="21"/>
+              <wire x1="-2.000" y1="2.800" x2="-2.000" y2="-2.800" width="0.150" layer="21"/>
+              <text x="-2.0" y="3.20" size="0.90" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-4.20" size="0.90" layer="27">&gt;VALUE</text>
+            </package>
+            <package name="TP_1MM">
+              <pad name="1" x="0.000" y="0.000" drill="1.000" diameter="2.000" shape="round"/>
+              <text x="-2.0" y="1.40" size="0.80" layer="25">&gt;NAME</text>
+              <text x="-2.0" y="-2.20" size="0.80" layer="27">&gt;VALUE</text>
+            </package>
+          </packages>
+        </library>
+      </libraries>
+      <classes>
+        <class number="0" name="default" width="0.4mm" drill="0.4mm">
+          <clearance class="0" value="0.25mm"/>
+        </class>
+        <class number="1" name="POWER" width="1.5mm" drill="0.6mm">
+          <clearance class="1" value="0.3mm"/>
+        </class>
+        <class number="2" name="SUPPLY" width="0.8mm" drill="0.5mm">
+          <clearance class="2" value="0.25mm"/>
+        </class>
+      </classes>
+      <elements>
+        <element name="J1" library="maglev_rig" package="TERM_508_2P" value="12V_IN" x="14.00" y="10.00" rot="R0"/>
+        <element name="F1" library="maglev_rig" package="RAD_5MM" value="2.5A_PTC" x="14.00" y="21.00" rot="R0"/>
+        <element name="C1" library="maglev_rig" package="CAP_RAD_8MM" value="470uF/25V" x="27.00" y="21.00" rot="R0"/>
+        <element name="C2" library="maglev_rig" package="RAD_5MM" value="100nF" x="25.00" y="10.00" rot="R0"/>
+        <element name="J2" library="maglev_rig" package="TERM_508_2P" value="COIL" x="14.00" y="50.00" rot="R0"/>
+        <element name="D1" library="maglev_rig" package="DO201AD" value="1N5401" x="16.00" y="34.00" rot="R180"/>
+        <element name="Q1" library="maglev_rig" package="TO220_VERT" value="IRLZ44N" x="29.00" y="47.00" rot="R90"/>
+        <element name="R1" library="maglev_rig" package="AXIAL_10MM" value="100R" x="30.00" y="33.00" rot="R90"/>
+        <element name="R2" library="maglev_rig" package="AXIAL_10MM" value="10k" x="24.00" y="33.00" rot="R90"/>
+        <element name="TP3" library="maglev_rig" package="TP_1MM" value="TP_DRAIN" x="7.00" y="41.00" rot="R0"/>
+        <element name="R5" library="maglev_rig" package="AXIAL_10MM" value="0R_STAR" x="36.00" y="8.00" rot="R0"/>
+        <element name="U2" library="maglev_rig" package="BUCK_4PIN" value="12V_TO_5V" x="49.00" y="49.00" rot="R0"/>
+        <element name="C3" library="maglev_rig" package="CAP_RAD_6MM" value="100uF/16V" x="64.00" y="50.00" rot="R0"/>
+        <element name="C4" library="maglev_rig" package="RAD_5MM" value="100nF" x="73.00" y="50.00" rot="R0"/>
+        <element name="U1" library="maglev_rig" package="ESP32S3_DEVKIT" value="ESP32-S3-N16R8" x="68.00" y="27.50" rot="R0"/>
+        <element name="C5" library="maglev_rig" package="RAD_5MM" value="10uF" x="45.00" y="27.50" rot="R0"/>
+        <element name="C6" library="maglev_rig" package="RAD_5MM" value="100nF" x="54.00" y="27.50" rot="R0"/>
+        <element name="R3" library="maglev_rig" package="AXIAL_10MM" value="1k" x="65.00" y="27.50" rot="R0"/>
+        <element name="C8" library="maglev_rig" package="RAD_5MM" value="100nF_C0G" x="76.00" y="27.50" rot="R0"/>
+        <element name="C7" library="maglev_rig" package="RAD_5MM" value="100nF" x="52.00" y="7.50" rot="R0"/>
+        <element name="J3" library="maglev_rig" package="JST_XH_3P" value="SS49E_HALL" x="64.00" y="7.50" rot="R0"/>
+        <element name="R4" library="maglev_rig" package="AXIAL_10MM" value="330R" x="77.00" y="7.50" rot="R0"/>
+        <element name="LED1" library="maglev_rig" package="LED_TH_5MM" value="STATUS" x="88.00" y="7.50" rot="R0"/>
+        <element name="SW1" library="maglev_rig" package="SW_6X6" value="CAL_BTN" x="85.00" y="50.00" rot="R0"/>
+        <element name="TP1" library="maglev_rig" package="TP_1MM" value="TP_HALL" x="84.00" y="27.50" rot="R0"/>
+        <element name="TP2" library="maglev_rig" package="TP_1MM" value="TP_PWM" x="90.00" y="27.50" rot="R0"/>
+      </elements>
+      <signals>
+        <signal name="+12V_RAW" class="1">
+          <contactref element="J1" pad="1"/>
+          <contactref element="F1" pad="1"/>
+        </signal>
+        <signal name="+12V" class="1">
+          <contactref element="F1" pad="2"/>
+          <contactref element="C1" pad="+"/>
+          <contactref element="C2" pad="1"/>
+          <contactref element="J2" pad="1"/>
+          <contactref element="D1" pad="K"/>
+          <contactref element="U2" pad="IN+"/>
+        </signal>
+        <signal name="PGND" class="1">
+          <contactref element="J1" pad="2"/>
+          <contactref element="C1" pad="-"/>
+          <contactref element="C2" pad="2"/>
+          <contactref element="Q1" pad="3"/>
+          <contactref element="R2" pad="2"/>
+          <contactref element="U2" pad="IN-"/>
+          <contactref element="R5" pad="1"/>
+          <polygon width="0.3" layer="16" isolate="0.4" rank="2">
+            <vertex x="1.00" y="1.00"/>
+            <vertex x="35.00" y="1.00"/>
+            <vertex x="35.00" y="59.00"/>
+            <vertex x="1.00" y="59.00"/>
+          </polygon>
+        </signal>
+        <signal name="COIL_DRAIN" class="1">
+          <contactref element="J2" pad="2"/>
+          <contactref element="D1" pad="A"/>
+          <contactref element="Q1" pad="2"/>
+          <contactref element="TP3" pad="1"/>
+        </signal>
+        <signal name="PWM_COIL" class="0">
+          <contactref element="U1" pad="GPIO5"/>
+          <contactref element="R1" pad="1"/>
+          <contactref element="R2" pad="1"/>
+          <contactref element="TP2" pad="1"/>
+        </signal>
+        <signal name="MOSFET_G" class="0">
+          <contactref element="R1" pad="2"/>
+          <contactref element="Q1" pad="1"/>
+        </signal>
+        <signal name="+5V" class="2">
+          <contactref element="U2" pad="OUT+"/>
+          <contactref element="C3" pad="+"/>
+          <contactref element="C4" pad="1"/>
+          <contactref element="U1" pad="5V"/>
+        </signal>
+        <signal name="+3V3" class="2">
+          <contactref element="U1" pad="3V3"/>
+          <contactref element="C5" pad="1"/>
+          <contactref element="C6" pad="1"/>
+          <contactref element="J3" pad="1"/>
+          <contactref element="C7" pad="1"/>
+        </signal>
+        <signal name="AGND" class="2">
+          <contactref element="R5" pad="2"/>
+          <contactref element="U2" pad="OUT-"/>
+          <contactref element="C3" pad="-"/>
+          <contactref element="C4" pad="2"/>
+          <contactref element="U1" pad="GND"/>
+          <contactref element="C5" pad="2"/>
+          <contactref element="C6" pad="2"/>
+          <contactref element="J3" pad="2"/>
+          <contactref element="C7" pad="2"/>
+          <contactref element="C8" pad="2"/>
+          <contactref element="LED1" pad="2"/>
+          <contactref element="SW1" pad="2"/>
+          <polygon width="0.3" layer="16" isolate="0.4" rank="2">
+            <vertex x="37.00" y="1.00"/>
+            <vertex x="99.00" y="1.00"/>
+            <vertex x="99.00" y="59.00"/>
+            <vertex x="37.00" y="59.00"/>
+          </polygon>
+        </signal>
+        <signal name="HALL_RAW" class="0">
+          <contactref element="J3" pad="3"/>
+          <contactref element="R3" pad="1"/>
+        </signal>
+        <signal name="HALL_FILT" class="0">
+          <contactref element="R3" pad="2"/>
+          <contactref element="C8" pad="1"/>
+          <contactref element="U1" pad="GPIO4"/>
+          <contactref element="TP1" pad="1"/>
+        </signal>
+        <signal name="LED_GPIO" class="0">
+          <contactref element="U1" pad="GPIO6"/>
+          <contactref element="R4" pad="1"/>
+        </signal>
+        <signal name="LED_A" class="0">
+          <contactref element="R4" pad="2"/>
+          <contactref element="LED1" pad="1"/>
+        </signal>
+        <signal name="BTN_CAL" class="0">
+          <contactref element="U1" pad="GPIO7"/>
+          <contactref element="SW1" pad="1"/>
+        </signal>
+      </signals>
+    </board>
+  </drawing>
+</eagle>
